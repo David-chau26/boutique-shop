@@ -1,0 +1,208 @@
+/* ==============================
+   Banner tổng thể
+================================= */
+
+.banner {
+  width: 100%;
+  background-color: #f5f6fa;
+  overflow: hidden;
+}
+
+/* ==============================
+   Container
+================================= */
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  width: 100%;
+  max-width: 1140px;
+  min-height: 360px;
+
+  margin: 0 auto;
+  padding: 25px 30px;
+}
+
+/* ==============================
+   Nội dung bên trái
+================================= */
+
+.bannerContent {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  padding-left: 0;
+}
+
+.subtitle {
+  margin-bottom: 8px;
+
+  color: #9da1aa;
+  font-size: 10px;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: 0.3px;
+}
+
+.title {
+  margin-bottom: 20px;
+
+  color: #222;
+  font-size: 22px;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: 0.3px;
+}
+
+.shopButton {
+  display: inline-block;
+
+  padding: 10px 15px;
+
+  background-color: #222;
+  color: #fff;
+
+  font-size: 10px;
+  font-weight: 400;
+  text-decoration: none;
+
+  transition: background-color 0.3s ease;
+}
+
+.shopButton:hover {
+  background-color: #555;
+  color: #fff;
+}
+
+/* ==============================
+   Khu vực hình ảnh
+================================= */
+
+.imageWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 60%;
+  height: 330px;
+
+  overflow: hidden;
+}
+
+.bannerImage {
+  display: block;
+
+  width: 115%;
+  height: 115%;
+
+  object-fit: contain;
+
+  transition: transform 0.4s ease;
+}
+
+/* Hiệu ứng phóng to nhẹ khi rê chuột */
+
+.imageWrapper:hover .bannerImage {
+  transform: scale(1.03);
+}
+
+/* ==============================
+   Tablet
+================================= */
+
+@media (max-width: 992px) {
+  .container {
+    min-height: 320px;
+    padding: 25px;
+  }
+
+  .title {
+    font-size: 20px;
+  }
+
+  .imageWrapper {
+    width: 58%;
+    height: 300px;
+  }
+
+  .bannerImage {
+    width: 115%;
+    height: 115%;
+  }
+}
+
+/* ==============================
+   Mobile
+================================= */
+
+@media (max-width: 768px) {
+  .container {
+    min-height: 300px;
+    padding: 25px 20px;
+  }
+
+  .bannerContent {
+    width: 45%;
+  }
+
+  .title {
+    font-size: 17px;
+  }
+
+  .imageWrapper {
+    width: 55%;
+    height: 260px;
+  }
+
+  .bannerImage {
+    width: 120%;
+    height: 120%;
+  }
+}
+
+/* ==============================
+   Mobile nhỏ
+================================= */
+
+@media (max-width: 576px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+
+    min-height: auto;
+    padding: 35px 20px 20px;
+  }
+
+  .bannerContent {
+    width: 100%;
+    text-align: center;
+  }
+
+  .subtitle {
+    font-size: 10px;
+  }
+
+  .title {
+    font-size: 22px;
+    line-height: 1.3;
+  }
+
+  .shopButton {
+    padding: 10px 16px;
+    font-size: 10px;
+  }
+
+  .imageWrapper {
+    width: 100%;
+    height: 230px;
+  }
+
+  .bannerImage {
+    width: 110%;
+    height: 110%;
+  }
+}

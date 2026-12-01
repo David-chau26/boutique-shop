@@ -1,0 +1,328 @@
+.detailPage {
+  width: 100%;
+  padding: 0 58px 60px;
+  background-color: #fff;
+  color: #333;
+}
+
+/* Khu vực sản phẩm */
+
+.productOverview {
+  display: grid;
+  grid-template-columns: 48% 52%;
+  gap: 25px;
+  padding-top: 5px;
+}
+
+/* Gallery */
+
+.imageGallery {
+  display: flex;
+  gap: 15px;
+  min-width: 0;
+}
+
+.thumbnailList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 65px;
+  flex-shrink: 0;
+}
+
+.thumbnail {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 65px;
+  height: 75px;
+  padding: 2px;
+  border: 1px solid transparent;
+  background-color: #fff;
+  cursor: pointer;
+}
+
+.thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.activeThumbnail {
+  border-color: #ddd;
+}
+
+.mainImageWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-width: 0;
+  height: 330px;
+}
+
+.mainImage {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Thông tin sản phẩm */
+
+.productInfo {
+  padding: 10px 0;
+}
+
+.productInfo h1 {
+  max-width: 450px;
+  margin: 0 0 22px;
+  color: #111;
+  font-size: 25px;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+.price {
+  margin-bottom: 25px;
+  color: #aaa;
+  font-size: 14px;
+  font-style: italic;
+}
+
+.description {
+  max-width: 440px;
+  margin-bottom: 25px;
+  color: #aaa;
+  font-size: 11px;
+  font-style: italic;
+  line-height: 1.8;
+}
+
+.category {
+  margin-bottom: 15px;
+  color: #999;
+  font-size: 10px;
+  font-style: italic;
+}
+
+.category strong {
+  color: #333;
+  font-weight: 500;
+}
+
+/* Giỏ hàng */
+
+.cartActions {
+  display: flex;
+  align-items: center;
+}
+
+.quantityControl {
+  display: flex;
+  align-items: center;
+  height: 26px;
+  border: 1px solid #e5e5e5;
+  color: #aaa;
+  font-size: 10px;
+}
+
+.quantityControl span {
+  padding: 0 10px;
+  font-style: italic;
+}
+
+.quantityControl button {
+  width: 22px;
+  height: 24px;
+  border: none;
+  background-color: #fff;
+  color: #333;
+  cursor: pointer;
+}
+
+.quantityControl strong {
+  color: #333;
+  font-weight: 400;
+}
+
+.addButton {
+  height: 26px;
+  padding: 0 17px;
+  border: none;
+  background-color: #333;
+  color: #fff;
+  cursor: pointer;
+  font-size: 10px;
+}
+
+.addButton:hover {
+  background-color: #555;
+}
+
+/* Mô tả chi tiết */
+
+.descriptionSection {
+  margin-top: 75px;
+}
+
+.descriptionTitle {
+  padding: 12px 15px;
+  border: none;
+  background-color: #333;
+  color: #fff;
+  font-size: 10px;
+  font-style: italic;
+}
+
+.descriptionSection h2 {
+  margin: 17px 0;
+  color: #333;
+  font-size: 13px;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.descriptionSection p {
+  max-width: 480px;
+  margin: 0;
+  white-space: pre-line;
+  color: #aaa;
+  font-size: 10px;
+  font-style: italic;
+  line-height: 1.8;
+}
+
+/* Sản phẩm liên quan */
+
+.relatedSection {
+  margin-top: 55px;
+}
+
+.relatedSection h2 {
+  margin-bottom: 17px;
+  color: #333;
+  font-size: 14px;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.relatedGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 150px);
+  gap: 20px;
+}
+
+.relatedCard {
+  cursor: pointer;
+  text-align: center;
+}
+
+.relatedCard img {
+  display: block;
+  width: 150px;
+  height: 190px;
+  object-fit: contain;
+  border: 1px solid #f1f1f1;
+}
+
+.relatedCard h3 {
+  margin: 10px 0 5px;
+  color: #555;
+  font-size: 10px;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.relatedCard p {
+  margin: 0;
+  color: #aaa;
+  font-size: 9px;
+  font-style: italic;
+}
+
+/* Trạng thái */
+
+.message {
+  padding: 60px;
+  color: #888;
+  text-align: center;
+}
+
+.message button {
+  padding: 10px 20px;
+  border: none;
+  background-color: #333;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Responsive */
+
+@media (max-width: 992px) {
+  .detailPage {
+    padding: 0 25px 40px;
+  }
+
+  .productOverview {
+    grid-template-columns: 1fr;
+  }
+
+  .productInfo h1 {
+    max-width: 100%;
+  }
+
+  .description {
+    max-width: 100%;
+  }
+
+  .mainImageWrapper {
+    height: 350px;
+  }
+}
+
+@media (max-width: 576px) {
+  .detailPage {
+    padding: 0 15px 35px;
+  }
+
+  .imageGallery {
+    gap: 8px;
+  }
+
+  .thumbnailList {
+    width: 50px;
+  }
+
+  .thumbnail {
+    width: 50px;
+    height: 60px;
+  }
+
+  .mainImageWrapper {
+    height: 260px;
+  }
+
+  .productInfo h1 {
+    font-size: 20px;
+  }
+
+  .cartActions {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .descriptionSection {
+    margin-top: 45px;
+  }
+
+  .relatedGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .relatedCard img {
+    width: 100%;
+    height: 180px;
+  }
+}

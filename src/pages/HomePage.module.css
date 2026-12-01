@@ -1,0 +1,22 @@
+.homePage {
+  background-color: #fff;
+}
+
+.productsSection {
+  padding: 70px 0;
+}
+
+.sectionTitle {
+  margin-bottom: 8px;
+
+  color: #222;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.sectionSubtitle {
+  margin-bottom: 8px;
+
+  color: #888;
+  font-size: 14px;
+}

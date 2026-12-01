@@ -1,0 +1,253 @@
+.checkoutPage {
+  width: 100%;
+  padding-bottom: 60px;
+  color: #212529;
+}
+
+/* ================= BANNER ================= */
+
+.banner {
+  min-height: 175px;
+  background-color: #f8f9fa;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 55px;
+  margin: 0 6px 40px;
+  box-sizing: border-box;
+}
+
+.banner h1 {
+  font-size: 28px;
+  font-weight: 400;
+  font-style: italic;
+  margin: 0;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  font-size: 12px;
+  font-style: italic;
+}
+
+.breadcrumb a {
+  color: #212529;
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  color: #777;
+}
+
+.breadcrumb .current {
+  color: #adb5bd;
+}
+
+/* ================= MAIN CONTENT ================= */
+
+.checkoutContainer {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 22px;
+
+  padding: 0 6px;
+  align-items: start;
+}
+
+/* ================= BILLING DETAILS ================= */
+
+.billingSection h2,
+.orderSection h2 {
+  font-size: 18px;
+  font-weight: 400;
+  font-style: italic;
+
+  margin: 0 0 26px;
+}
+
+.formGroup {
+  margin-bottom: 18px;
+}
+
+.formGroup label {
+  display: block;
+
+  margin-bottom: 10px;
+
+  color: #555;
+  font-size: 12px;
+  font-style: italic;
+  letter-spacing: 1px;
+}
+
+.formGroup input {
+  display: block;
+  width: 100%;
+  height: 38px;
+
+  box-sizing: border-box;
+  padding: 0 12px;
+
+  border: 1px solid #d5dbe0;
+  border-radius: 0;
+
+  background-color: #fff;
+  color: #333;
+
+  font-family: inherit;
+  font-size: 11px;
+
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.formGroup input:focus {
+  border-color: #777;
+}
+
+.formGroup input::placeholder {
+  color: #adb5bd;
+}
+
+/* ================= PLACE ORDER BUTTON ================= */
+
+.placeOrderButton {
+  display: inline-block;
+
+  background-color: #3b3b3b;
+  color: #fff;
+
+  border: none;
+  border-radius: 0;
+
+  padding: 10px 20px;
+
+  font-family: inherit;
+  font-size: 13px;
+  font-style: italic;
+
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.placeOrderButton:hover {
+  background-color: #222;
+}
+
+/* ================= YOUR ORDER ================= */
+
+.orderSection {
+  background-color: #f8f9fa;
+  padding: 40px 32px;
+
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+.orderSection h2 {
+  margin-bottom: 25px;
+}
+
+/* Danh sách sản phẩm */
+
+.orderItems {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.orderItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+
+  gap: 12px;
+  padding-bottom: 12px;
+
+  border-bottom: 1px solid #e1e1e1;
+
+  font-size: 12px;
+  font-style: italic;
+}
+
+.productName {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.productPrice {
+  color: #999;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+/* Tổng tiền */
+
+.totalRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 12px;
+  margin-top: 18px;
+
+  font-size: 13px;
+  font-style: italic;
+}
+
+.totalPrice {
+  color: #777;
+  white-space: nowrap;
+}
+
+.emptyMessage {
+  color: #777;
+  font-size: 13px;
+  font-style: italic;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+  .banner {
+    min-height: 130px;
+    padding: 25px;
+
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+
+    gap: 20px;
+  }
+
+  .checkoutContainer {
+    grid-template-columns: 1fr;
+    gap: 35px;
+
+    padding: 0 20px;
+  }
+
+  .orderSection {
+    padding: 30px 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .banner h1 {
+    font-size: 24px;
+  }
+
+  .breadcrumb {
+    font-size: 11px;
+  }
+
+  .orderSection {
+    padding: 25px 18px;
+  }
+}

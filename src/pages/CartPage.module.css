@@ -1,0 +1,452 @@
+
+.cartPage {
+  width: 100%;
+  padding-bottom: 50px;
+  background-color: #ffffff;
+}
+
+/* =========================
+   Banner
+========================= */
+
+.pageBanner {
+  height: 170px;
+  margin: 18px 12px 42px;
+  padding: 0 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background-color: #f8f9fa;
+}
+
+.pageBanner h1 {
+  margin: 0;
+  color: #111111;
+  font-size: 28px;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.pageBanner span {
+  color: #b5b5b5;
+  font-size: 12px;
+  font-style: italic;
+}
+
+/* =========================
+   Shopping Cart
+========================= */
+
+.cartSection {
+  padding: 0 12px;
+}
+
+.cartSection h2 {
+  margin: 0 0 22px;
+  color: #333333;
+  font-size: 18px;
+  font-weight: 400;
+  font-style: italic;
+}
+
+/* =========================
+   Layout
+========================= */
+
+.cartLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(250px, 1fr);
+  gap: 22px;
+  align-items: start;
+}
+
+.cartContent {
+  min-width: 0;
+}
+
+/* =========================
+   Table Header
+========================= */
+
+.tableHeader {
+  min-height: 43px;
+  padding: 0 18px;
+
+  display: grid;
+  grid-template-columns:
+    0.8fr
+    1.45fr
+    1fr
+    1fr
+    1fr
+    0.55fr;
+
+  align-items: center;
+  text-align: center;
+
+  background-color: #f8f9fa;
+  color: #333333;
+  font-size: 12px;
+  font-style: italic;
+}
+
+/* =========================
+   Cart Item
+========================= */
+
+.cartItem {
+  min-height: 115px;
+  padding: 12px 18px;
+
+  display: grid;
+  grid-template-columns:
+    0.8fr
+    1.45fr
+    1fr
+    1fr
+    1fr
+    0.55fr;
+
+  align-items: center;
+  text-align: center;
+
+  color: #333333;
+}
+
+/* =========================
+   Common Columns
+========================= */
+
+.imageColumn,
+.productColumn,
+.priceColumn,
+.quantityColumn,
+.totalColumn,
+.removeColumn {
+  min-width: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+}
+
+/* =========================
+   Image
+========================= */
+
+.imageColumn img {
+  width: 55px;
+  height: 70px;
+  object-fit: contain;
+}
+
+/* =========================
+   Product
+========================= */
+
+.productColumn {
+  padding: 0 10px;
+}
+
+.productColumn p {
+  margin: 0;
+
+  font-size: 14px;
+  font-style: italic;
+  line-height: 1.4;
+}
+
+/* =========================
+   Price and Total
+========================= */
+
+.priceColumn,
+.totalColumn {
+  flex-direction: column;
+}
+
+.priceColumn p,
+.totalColumn p {
+  margin: 0 0 7px;
+
+  color: #999999;
+  font-size: 12px;
+}
+
+.priceColumn span,
+.totalColumn span {
+  color: #999999;
+  font-size: 11px;
+}
+
+/* =========================
+   Quantity
+========================= */
+
+.quantityColumn {
+  gap: 10px;
+}
+
+.quantityColumn button {
+  padding: 0;
+
+  border: none;
+  background: transparent;
+
+  color: #000000;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.quantityColumn button:disabled {
+  cursor: not-allowed;
+  opacity: 0.3;
+}
+
+.quantityColumn span {
+  min-width: 15px;
+  font-size: 12px;
+}
+
+/* =========================
+   Remove
+========================= */
+
+.removeColumn button {
+  padding: 4px;
+
+  border: none;
+  background: transparent;
+
+  color: #777777;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.removeColumn button:hover {
+  color: #d9534f;
+}
+
+/* =========================
+   Empty Cart
+========================= */
+
+.emptyCart {
+  padding: 50px 20px;
+
+  text-align: center;
+
+  background-color: #f8f9fa;
+  color: #777777;
+}
+
+.emptyCart a {
+  color: #333333;
+  font-style: italic;
+}
+
+/* =========================
+   Cart Actions
+========================= */
+
+.cartActions {
+  min-height: 60px;
+  margin-top: 18px;
+  padding: 0 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 15px;
+
+  background-color: #f8f9fa;
+}
+
+.continueButton,
+.checkoutButton {
+  padding: 10px;
+
+  border: none;
+  background: transparent;
+
+  color: #555555;
+  font-size: 12px;
+  font-style: italic;
+  cursor: pointer;
+}
+
+.checkoutButton {
+  border: 1px solid #555555;
+}
+
+.continueButton:hover,
+.checkoutButton:hover {
+  color: #111111;
+}
+
+/* =========================
+   Cart Summary
+========================= */
+
+.cartSummary {
+  padding: 38px 32px;
+  background-color: #f8f9fa;
+}
+
+.cartSummary h3 {
+  margin: 0 0 24px;
+
+  color: #222222;
+  font-size: 18px;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.summaryRow {
+  padding: 14px 0;
+
+  display: flex;
+  justify-content: space-between;
+
+  gap: 12px;
+
+  border-bottom: 1px solid #dddddd;
+
+  color: #444444;
+  font-size: 12px;
+  font-style: italic;
+}
+
+.summaryRow strong {
+  font-weight: 400;
+}
+
+/* =========================
+   Coupon
+========================= */
+
+.coupon {
+  margin-top: 20px;
+}
+
+.coupon input {
+  width: 100%;
+  height: 35px;
+  padding: 0 10px;
+
+  box-sizing: border-box;
+
+  border: 1px solid #d8d8d8;
+  outline: none;
+
+  font-size: 11px;
+}
+
+.coupon input:focus {
+  border-color: #999999;
+}
+
+.coupon button {
+  width: 100%;
+  height: 34px;
+
+  border: none;
+  background-color: #3e3e3e;
+
+  color: #ffffff;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.coupon button:hover {
+  background-color: #222222;
+}
+
+/* =========================
+   Responsive: Tablet
+========================= */
+
+@media (max-width: 992px) {
+  .cartLayout {
+    grid-template-columns: 1fr;
+  }
+
+  .cartSummary {
+    max-width: 100%;
+  }
+}
+
+/* =========================
+   Responsive: Mobile
+========================= */
+
+@media (max-width: 768px) {
+  .pageBanner {
+    height: 130px;
+    margin: 15px 10px 30px;
+    padding: 0 25px;
+  }
+
+  .pageBanner h1 {
+    font-size: 24px;
+  }
+
+  .tableHeader {
+    display: none;
+  }
+
+  .cartItem {
+    grid-template-columns: 80px 1fr;
+    gap: 15px;
+    padding: 20px 10px;
+
+    border-bottom: 1px solid #eeeeee;
+  }
+
+  .imageColumn {
+    grid-row: span 4;
+  }
+
+  .productColumn,
+  .priceColumn,
+  .quantityColumn,
+  .totalColumn,
+  .removeColumn {
+    justify-content: flex-start;
+    text-align: left;
+  }
+
+  .productColumn {
+    padding: 0;
+  }
+
+  .priceColumn,
+  .totalColumn {
+    align-items: flex-start;
+  }
+
+  .quantityColumn {
+    justify-content: flex-start;
+  }
+
+  .cartActions {
+    flex-direction: column;
+    align-items: stretch;
+
+    padding: 15px;
+  }
+
+  .continueButton,
+  .checkoutButton {
+    text-align: center;
+  }
+
+  .cartSummary {
+    padding: 30px 20px;
+  }
+}
